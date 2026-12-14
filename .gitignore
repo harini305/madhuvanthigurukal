@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+docs/
+design-backups/
+shots/
+.taste-skill
+*.log
+.env*
+.vercel
